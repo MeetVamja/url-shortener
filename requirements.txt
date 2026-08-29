@@ -1,0 +1,40 @@
+# Web Framework
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+gunicorn==23.0.0
+
+# Database
+sqlalchemy[asyncio]==2.0.41
+asyncpg==0.30.0
+greenlet==3.2.2
+
+# Redis
+redis[hiredis]==6.2.0
+
+# Kafka
+aiokafka==0.12.0
+
+# Validation & Config
+pydantic==2.11.3
+pydantic-settings==2.9.1
+
+# Monitoring
+prometheus-client==0.22.1
+prometheus-fastapi-instrumentator==7.0.2
+
+# C++ Bindings
+pybind11==2.13.6
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.26.0
+pytest-cov==6.1.1
+httpx==0.28.1
+
+# Load Testing
+locust
+
+# Utilities
+python-dotenv==1.1.0
+python-multipart==0.0.20
+user-agents==2.2.0
